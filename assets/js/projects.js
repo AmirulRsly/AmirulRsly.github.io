@@ -18,11 +18,12 @@ window.PROJECTS = [
     cover: "cover-nms.webp",
     coverLarge: "nms1.webp",
     preview: "nmsclip1.webp",
-    tags: ["Unreal Engine", "C++", "Blueprints", "Pathfinding", "Game AI", "MQTT", "Perforce"],
+    tags: ["Unreal Engine", "C++", "Blueprints", "Pathfinding", "Game AI", "MQTT", "nDisplay", "Perforce"],
     links: [{ label: "View on CraveFX", url: "https://cravefx.com/portfolio/singapore-odyssea-a-journey-through-time/" }],
     body: [
       "Singapore Odyssea: A Journey Through Time is an immersive installation for the Glass Rotunda and Globe Ramp at the National Museum of Singapore, built at CraveFX in Unreal Engine. Across its four episodes, a companion creature, the familiar, moves along the ramp with visitors.",
       "I worked on the familiar's behaviour: its pathfinding, then navigation to dynamic endpoints driven by live visitor coordinates sent over MQTT, so it always knows where to go next. I later wrote custom obstacle avoidance that replaced the old pathfinder in all the Blueprints, built the animation state control rigs and a skin manager for the companion, and optimised its MQTT-driven movement.",
+      "The installation runs on an nDisplay cluster, where each screen is its own node with its own copy of the world. At first the familiar only moved on one screen when it crossed to the next. I fixed this with cluster events: the primary node receives the MQTT data and broadcasts the familiar's target position to every node, so all screens act on the same data and the familiar moves seamlessly from one screen to the next.",
       "I packaged and shipped the ramp test builds for all four episodes, each with a changelog, adding debug and stress-test indicators, collider visibility, field-of-view tuning and a fix for the familiar moonwalking. I also made the forked and rolled-back builds.",
       "I also shipped the final production build and helped prepare the source handover to the client. The project lived in a Perforce repository."
     ],
@@ -724,7 +725,7 @@ window.EXPERIENCE = [
         text: "Develop client projects in Unity, Unreal Engine and PlayCanvas. I developed the two apps of the Singapore River Cruise by WaterB boat guide and still look after them: the passenger web app, built from scratch and bridged to the boat app over Socket.IO so GPS positions line up on both maps, and river snapping to keep the boats on course. Other work includes test builds for the National Museum of Singapore's Glass Rotunda installation, the gameplay front end of an unreleased card game, and porting an unreleased 3D action game to WebGPU and Android.",
         skills: ["Unity", "Unreal Engine", "PlayCanvas", "Game Development", "Web Application Development"] },
       { title: "Junior Interactive Developer", type: "Contract", start: "2024-03", end: "2025-02",
-        text: "Built the companion's pathfinding and its navigation to live MQTT coordinates in Unreal Engine for the National Museum of Singapore's Glass Rotunda installation, and worked on the NHB Kebaya game in PlayCanvas.",
+        text: "Built the companion's pathfinding and its navigation to live MQTT coordinates in Unreal Engine, synced across an nDisplay cluster, for the National Museum of Singapore's Glass Rotunda installation, and worked on the NHB Kebaya game in PlayCanvas.",
         skills: ["Game Development", "Unity", "Unreal Engine", "PlayCanvas"] }
     ],
     projects: ["singapore-odyssea", "waterb-boat-app", "waterb-web-app", "kebaya-quest", "unreleased-action-game", "unreleased-card-game", "jumpchain"]
