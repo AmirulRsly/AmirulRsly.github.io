@@ -163,8 +163,8 @@ window.PROJECTS = [
   },
   {
     slug: "waterb-boat-app",
-    title: "WaterB Boat Guide: Boat Display App",
-    short: "The app on the TVs of WaterB's river boats: a live map of the ride, fed by GPS, shared with every boat and passenger.",
+    title: "Singapore River Cruise by WaterB: Boat Display App",
+    short: "The app on the TVs of the Singapore River Cruise by WaterB boats: a live map of the ride, fed by GPS, shared with every boat and passenger.",
     category: "apps",
     kind: "Kiosk App",
     engine: "Unity · C# · Socket.IO",
@@ -174,7 +174,7 @@ window.PROJECTS = [
     tags: ["Unity", "C#", "Socket.IO", "GPS", "Python", "macOS", "Android", "Stream Deck", "Git"],
     links: [],
     body: [
-      "The display app on the TVs of WaterB's river boats in Singapore, built at CraveFX. I'm the developer responsible for it and for its passenger web app, from new features to the builds that go on the boats; a teammate handles the backend.",
+      "The display app on the TVs of the Singapore River Cruise by WaterB boats, built at CraveFX. I'm the developer responsible for it and for its passenger web app, from new features to the builds that go on the boats; a teammate handles the backend.",
       "It connects to the boat's GPS and sends its position over Socket.IO, which I set up as the bridge to the passenger web app, so every boat's live position lands precisely on both the display maps and the passengers' phones. Passengers scan its QR code to open the web app. I built the QR code generator, a Tour Guide Mode (unlocked with five taps on the QR code), the video and music playback, and Stream Deck and keyboard shortcuts for the crew, and I ship the builds, first for Android and now for macOS.",
       "The boats used to zigzag and drift off the river, so I wrote river snapping that clamps the raw GPS point onto the river, compared ride data from phones and GPS receivers, and picked a sub-metre GNSS receiver that fixed the zigzag. I also wrote a Python bridge that reads the serial GPS, sends it over a socket, and reconnects by itself when the GPS drops.",
       "For reliability on the Mac kiosks I measured performance, stress-tested a Mac mini for heat, and added a docked mode and video failsafes. I also made the river masking, three water shaders, Stream Deck profiles with a script that generates them, and a documented setup bundle for the kiosk Macs."
@@ -184,7 +184,7 @@ window.PROJECTS = [
   },
   {
     slug: "waterb-web-app",
-    title: "WaterB Boat Guide: Passenger Web App",
+    title: "Singapore River Cruise by WaterB: Passenger Web App",
     short: "The phone app passengers open from the boat's QR code, built from scratch: a live map of the ride kept in sync with the boat's GPS, plus landmarks, bookmarks and sharing.",
     category: "apps",
     kind: "Web App",
@@ -195,7 +195,7 @@ window.PROJECTS = [
     tags: ["PlayCanvas", "JavaScript", "HTML5", "Socket.IO", "Mobile Web", "UI"],
     links: [],
     body: [
-      "The passenger web app for WaterB's river boats, built at CraveFX. I'm the developer responsible for it, alongside the boat display app. Passengers open it by scanning the QR code on the boat's display, which signs them in with a token.",
+      "The passenger web app for the Singapore River Cruise by WaterB boats, built at CraveFX. I'm the developer responsible for it, alongside the boat display app. Passengers open it by scanning the QR code on the boat's display, which signs them in with a token.",
       "I built it from scratch in PlayCanvas, working from the wireframes: a live map of the ride with the boat and its trail, camera pan and follow, points of interest with their stories, bookmarks for saved locations, screenshots and share-your-ride, all with a UI that adapts to any phone.",
       "The trickiest part was linking it to the boat. I worked out how to use Socket.IO to bridge the boat's display app and the web app, so each GPS coordinate from the boat lands at the same precise spot on both maps, even though one runs in Unity on the boat's TV and the other in PlayCanvas on the passenger's phone.",
       "Later I rebuilt the app in HTML5 to remove the PlayCanvas dependency."
@@ -721,7 +721,7 @@ window.EXPERIENCE = [
     place: "Kuala Lumpur, Malaysia · Hybrid",
     roles: [
       { title: "Junior Interactive Media and Game Developer", type: "Full-time", start: "2025-02", end: null,
-        text: "Develop client projects in Unity, Unreal Engine and PlayCanvas. I developed the WaterB boat guide's two apps and still look after them: the passenger web app, built from scratch and bridged to the boat app over Socket.IO so GPS positions line up on both maps, and river snapping to keep the boats on course. Other work includes test builds for the National Museum of Singapore's Glass Rotunda installation, the gameplay front end of an unreleased card game, and porting an unreleased 3D action game to WebGPU and Android.",
+        text: "Develop client projects in Unity, Unreal Engine and PlayCanvas. I developed the two apps of the Singapore River Cruise by WaterB boat guide and still look after them: the passenger web app, built from scratch and bridged to the boat app over Socket.IO so GPS positions line up on both maps, and river snapping to keep the boats on course. Other work includes test builds for the National Museum of Singapore's Glass Rotunda installation, the gameplay front end of an unreleased card game, and porting an unreleased 3D action game to WebGPU and Android.",
         skills: ["Unity", "Unreal Engine", "PlayCanvas", "Game Development", "Web Application Development"] },
       { title: "Junior Interactive Developer", type: "Contract", start: "2024-03", end: "2025-02",
         text: "Built the companion's pathfinding and its navigation to live MQTT coordinates in Unreal Engine for the National Museum of Singapore's Glass Rotunda installation, and worked on the NHB Kebaya game in PlayCanvas.",
