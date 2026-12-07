@@ -275,6 +275,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/blizzard-jump" }],
     body: [
       "A take on Doodle Jump without the shooting or the enemies, built for a client.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "The game itself was simple to make. The real challenge was tuning the gyroscope that steers the player left and right: finding the sweet spot took a lot of playtesting. It was my first project with gyro controls."
     ],
     media: ["jg1.webp", "jg2.webp", "jg3.webp", "jg4.webp",
@@ -297,6 +298,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/endlessrunner" }],
     body: [
       "My attempt at a Subway Surfers style runner, built for a client.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "I found out that the way Subway Surfers' world sways left, right, up and down doesn't come from where the objects are placed: it is a shader. Following a YouTube tutorial, I recreated that curved-world shader and built it into this game."
     ],
     media: ["er1.webp", "er2.webp", "er3.webp",
@@ -319,6 +321,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/rhythm-game" }],
     body: [
       "A simple rhythm game inspired by Piano Tiles, built for a client.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "Each song and its tile sequence are fetched from the server at runtime, picked by a URL parameter, so songs can be added or adjusted from the backend without rebuilding the game.",
       "The itch.io build is a standalone test version: it runs entirely from bundled songs and doesn't connect to the server, so it's for trying out the gameplay."
     ],
@@ -341,6 +344,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/battlequiz" }],
     body: [
       "Another gamified quiz for a client, this time set in a battle.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "Answer correctly and you attack the enemy: the damage depends on how many times you tap the prompt button before time runs out. Answer wrong and a roulette spins, and whatever it lands on changes your HP.",
       "The questions and their answers aren't built into the game: each set is pulled from the client's backend, so new quizzes can be added without a new build."
     ],
@@ -364,6 +368,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/inflationgame" }],
     body: [
       "An educational game about addition and how inflation works, built for a client.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "The player taps numbered jewels until their total matches the number in the box, before time runs out."
     ],
     media: ["inf1.webp", "inf2.webp",
@@ -386,6 +391,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/landmine-panic" }],
     body: [
       "A memory minigame for a client. The player gets a few seconds to memorise where the keys are across the 2 × 2 hole segments, then the keys are buried under dirt.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "Pick the right hole to find a key; pick wrong and you get bombed and lose health. The part I'm proudest of is the intro animation, with the hole segments dropping in one by one."
     ],
     media: ["lm1.webp", "lm2.webp", "lm3.webp",
@@ -408,6 +414,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/speed-reading-game" }],
     body: [
       "A minigame for kids that challenges their reading speed and comprehension, built for a client.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "Players read a short passage, then pick the right answer from three choices. At heart it is a simple quiz, with extra interactivity and animation to make it fun."
     ],
     media: ["sr1.webp", "sr2.webp", "sr3.webp", "sr4.webp",
@@ -430,6 +437,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/infiniterun" }],
     body: [
       "My attempt at a Temple Run style game, built for a client, and it turned out well.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "Players swipe up, left and right to jump and turn."
     ],
     media: ["ir1.webp", "ir2.webp",
@@ -452,6 +460,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/mazequiz-prototype1" }],
     body: [
       "A maze minigame built for a client.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "The player first sees the whole maze from a bird's-eye view. Then the camera zooms in and their view shrinks to a small circle, so they have to rely on memory to pick the path to the exit. Wrong turns cost health.",
       "It was my first time using Unity's AI NavMesh, and it worked nicely: the fox finds its own way to wherever the player chooses to move."
     ],
@@ -475,6 +484,7 @@ window.PROJECTS = [
     links: [{ label: "Play on itch.io", url: "https://amirulrsly.itch.io/netnumber" }],
     body: [
       "My first freelance game development job: the client asked me to recreate an existing game called Net Number.",
+      "It's built in Unity WebGL to be played inside the client's React app, on both mobile and web. To playtest it the way players would, I made my own React app that loads the game, so I could try it on phone and desktop before handing it over.",
       "It's an educational maths game. The player drags a net over a grid of positive and negative numbers to catch the highest possible sum, and only the best possible placement counts as correct.",
       "I remember feeling grateful and really enjoying the challenge. It's where I realised I have a knack for making games for other people, because to me it feels like playing a game."
     ],
