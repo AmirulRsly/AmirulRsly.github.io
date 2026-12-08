@@ -293,10 +293,14 @@ p { margin: 0 0 1em; }
 .proj {
   position: relative; display: flex; flex-direction: column; text-align: left; padding: 0; overflow: hidden;
   border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);
-  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0));
   transition: transform .25s ease-out, box-shadow .3s, border-color .3s, opacity .35s, scale .35s;
 }
-.proj:hover { --ty: -6px; box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
+/* The 3D tilt is applied only while hovered: a resting 3D transform keeps every card
+   on its own GPU layer, which can show thin tile seams at fractional display scaling. */
+.proj:hover {
+  --ty: -6px; box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0));
+}
 .proj.is-hidden { display: none; }
 .proj.is-entering { animation: pop .45s cubic-bezier(.2, .9, .3, 1.2) both; }
 @keyframes pop { from { opacity: 0; scale: .92; } }
