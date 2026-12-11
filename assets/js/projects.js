@@ -172,13 +172,13 @@ window.PROJECTS = [
     date: "2024-03",
     cover: "cover-wbboat.webp",
     preview: "wbboatclip1.webp",
-    tags: ["Unity", "C#", "Socket.IO", "GPS", "Python", "macOS", "Android", "Stream Deck", "Git"],
+    tags: ["Unity", "C#", "Socket.IO", "Real-time Multiplayer Sync", "GPS", "Python", "macOS", "Android", "Stream Deck", "Git"],
     links: [],
     body: [
       "The display app on the TVs of the Singapore River Cruise by WaterB boats, built at CraveFX. I'm the developer responsible for it and for its passenger web app, from new features to the builds that go on the boats; a teammate handles the backend.",
-      "It connects to the boat's GPS and sends its position over Socket.IO, which I set up as the bridge to the passenger web app, so every boat's live position lands precisely on both the display maps and the passengers' phones. Passengers scan its QR code to open the web app. I built the QR code generator, a Tour Guide Mode (unlocked with five taps on the QR code), the video and music playback, and Stream Deck and keyboard shortcuts for the crew, and I ship the builds, first for Android and now for macOS.",
+      "It works like a multiplayer map: each boat signs in with its own account (the backend is a teammate's), and using its API I set up Socket.IO so every boat shares its live GPS position. Each boat's display shows all the other boats moving on the river, and the same map carries over to the passengers' phones. Passengers scan its QR code to open the web app. I built the QR code generator, a Tour Guide Mode (unlocked with five taps on the QR code), the video and music playback, and Stream Deck and keyboard shortcuts for the crew, and I ship the builds, first for Android and now for macOS.",
       "The boats used to zigzag and drift off the river, so I wrote river snapping that clamps the raw GPS point onto the river, compared ride data from phones and GPS receivers, and picked a sub-metre GNSS receiver that fixed the zigzag. I also wrote a Python bridge that reads the serial GPS, sends it over a socket, and reconnects by itself when the GPS drops.",
-      "For reliability on the Mac kiosks I measured performance, stress-tested a Mac mini for heat, and added a docked mode and video failsafes. I also made the river masking, three water shaders, Stream Deck profiles with a script that generates them, and a documented setup bundle for the kiosk Macs."
+      "For the Mac kiosks I stress-tested a Mac mini for heat, added a docked mode and video failsafes, and made the river masking, three water shaders, generated Stream Deck profiles and a documented setup bundle."
     ],
     media: ["wbboat1.webp", "wbboat2.webp",
       { src: "wbboatclip1.webp", clip: true }, { src: "wbboatclip2.webp", clip: true }]
@@ -198,7 +198,7 @@ window.PROJECTS = [
     body: [
       "The passenger web app for the Singapore River Cruise by WaterB boats, built at CraveFX. I'm the developer responsible for it, alongside the boat display app. Passengers open it by scanning the QR code on the boat's display, which signs them in with a token.",
       "I built it from scratch in PlayCanvas, working from the wireframes: a live map of the ride with the boat and its trail, camera pan and follow, points of interest with their stories, bookmarks for saved locations, screenshots and share-your-ride, all with a UI that adapts to any phone.",
-      "The trickiest part was linking it to the boat. I worked out how to use Socket.IO to bridge the boat's display app and the web app, so each GPS coordinate from the boat lands at the same precise spot on both maps, even though one runs in Unity on the boat's TV and the other in PlayCanvas on the passenger's phone.",
+      "The trickiest part was linking it to the boats. Each boat signs in with its own account through the backend API, and I used that API with Socket.IO to share every boat's live GPS position across all the boat logins. Like a multiplayer map, passengers see the other boats moving on the river too, at the same precise spots as on the Unity displays on the boats' TVs.",
       "Later I converted the app to HTML5 and three.js using agentic development, removing the PlayCanvas dependency."
     ],
     media: ["wbweb1.webp", "wbweb2.webp", "wbweb3.webp", "wbweb4.webp", "wbweb5.webp", "wbweb6.webp",
