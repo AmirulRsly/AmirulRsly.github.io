@@ -273,6 +273,15 @@ p { margin: 0 0 1em; }
 .exp__projects { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; color: var(--muted); }
 .exp__proj { border: 1px solid var(--line); background: var(--bg-2); color: var(--accent); padding: 6px 12px; border-radius: 999px; font: 600 13px var(--display); letter-spacing: .04em; transition: border-color .2s, transform .2s; }
 .exp__proj:hover { border-color: var(--accent); transform: translateY(-2px); }
+.refs { margin-top: 34px; }
+.refs__title { margin: 0 0 14px; font: 700 20px var(--display); color: var(--accent); }
+.refs__list { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.refs__card { padding: 20px 26px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.refs__card h4 { margin: 0 0 4px; font: 700 17px/1.3 var(--display); }
+.refs__card p { margin: 0 0 8px; font-size: 15px; color: var(--muted); }
+.refs__card a { color: var(--accent); font: 600 14px var(--display); letter-spacing: .04em; text-decoration: none; }
+.refs__card a:hover { text-decoration: underline; }
+.refs__note { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
 .tl--work::before { border-color: var(--accent-2); box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent-2) 18%, transparent); }
 .tl--work .tl__icon { background: color-mix(in srgb, var(--accent-2) 14%, transparent); color: var(--accent-2); }
 .tl--work .tl__date { color: var(--accent-2); }
@@ -513,7 +522,7 @@ kbd.is-hit { background: var(--accent); color: var(--on-accent); border-color: v
   .hero__inner { grid-template-columns: 1fr; gap: 48px; }
   .card-char { justify-self: start; max-width: 380px; }
   .about { grid-template-columns: 1fr; gap: 44px; }
-  .exp { grid-template-columns: 1fr; }
+  .exp, .refs__list { grid-template-columns: 1fr; }
   .grid { grid-template-columns: repeat(2, 1fr); }
   .proj--featured { grid-row: auto; }
   .proj--featured .proj__media { aspect-ratio: 16 / 9; flex: none; min-height: 0; }
