@@ -748,7 +748,7 @@ window.EXPERIENCE = [
     place: "Kuala Lumpur, Malaysia · On-site",
     roles: [
       { title: "Junior Developer", type: "Full-time", start: "2024-01", end: "2024-03",
-        text: "Oversaw the company's learning management system (LMS), learning and working hands-on with cloud services, PHP, SQL and Linux (Ubuntu).",
+        text: "Oversaw the company's learning management system (LMS), learning and working hands-on with cloud services, PHP, SQL and Linux (Ubuntu). I also did R&D on React Native with a Unity wrapper (Unity embedded in the app) for the company's educational app, and built a working prototype.",
         skills: ["PHP", "SQL", "Linux", "Cloud Services"] },
       { title: "Game Design Intern", type: "Internship", start: "2023-09", end: "2023-12",
         text: "Helped develop educational games and minigames for grade schoolers: programming, design and documentation in Unity and C#, in an agile team.",
