@@ -189,17 +189,17 @@ window.PROJECTS = [
     short: "The phone app passengers open from the boat's QR code, built from scratch: a live map of the ride kept in sync with the boat's GPS, plus landmarks, bookmarks and sharing.",
     category: "apps",
     kind: "Web App",
-    engine: "PlayCanvas · JavaScript · HTML5",
+    engine: "JavaScript · HTML5 · three.js · PlayCanvas",
     date: "2024-03",
     cover: "cover-wbweb.webp",
     preview: "wbwebclip1.webp",
-    tags: ["PlayCanvas", "JavaScript", "HTML5", "Socket.IO", "Mobile Web", "UI"],
+    tags: ["PlayCanvas", "three.js", "JavaScript", "HTML5", "Socket.IO", "Agentic Development", "Mobile Web", "UI"],
     links: [],
     body: [
       "The passenger web app for the Singapore River Cruise by WaterB boats, built at CraveFX. I'm the developer responsible for it, alongside the boat display app. Passengers open it by scanning the QR code on the boat's display, which signs them in with a token.",
       "I built it from scratch in PlayCanvas, working from the wireframes: a live map of the ride with the boat and its trail, camera pan and follow, points of interest with their stories, bookmarks for saved locations, screenshots and share-your-ride, all with a UI that adapts to any phone.",
       "The trickiest part was linking it to the boat. I worked out how to use Socket.IO to bridge the boat's display app and the web app, so each GPS coordinate from the boat lands at the same precise spot on both maps, even though one runs in Unity on the boat's TV and the other in PlayCanvas on the passenger's phone.",
-      "Later I rebuilt the app in HTML5 to remove the PlayCanvas dependency."
+      "Later I converted the app to HTML5 and three.js using agentic development, removing the PlayCanvas dependency."
     ],
     media: ["wbweb1.webp", "wbweb2.webp", "wbweb3.webp", "wbweb4.webp", "wbweb5.webp", "wbweb6.webp",
       { src: "wbwebclip1.webp", clip: true }, { src: "wbwebclip2.webp", clip: true }, { src: "wbwebclip3.webp", clip: true }, { src: "wbwebclip4.webp", clip: true }]
@@ -247,14 +247,15 @@ window.PROJECTS = [
     short: "Unreleased. Details after launch.",
     category: "games",
     kind: "Card Game",
-    engine: "PlayCanvas · JavaScript",
+    engine: "PlayCanvas · JavaScript · three.js",
     date: "2025-07",
     confidential: true,
     cover: "cover-confidential-2.webp",
-    tags: ["PlayCanvas", "JavaScript", "Confidential"],
+    tags: ["PlayCanvas", "three.js", "JavaScript", "Agentic Development", "Confidential"],
     links: [],
     body: [
-      "This project hasn't been released yet, so it's kept confidential for now. Screenshots and details will be added after launch."
+      "This project hasn't been released yet, so it's kept confidential for now. Screenshots and details will be added after launch.",
+      "I built the gameplay front end and an AR card-info map for Android and iOS, and later converted the game to HTML5 and three.js using agentic development, removing the PlayCanvas dependency."
     ],
     media: ["confidential-2.webp"]
   },
