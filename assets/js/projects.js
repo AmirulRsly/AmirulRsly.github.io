@@ -728,7 +728,7 @@ window.EXPERIENCE = [
     company: "CraveFX",
     url: "https://cravefx.com/",
     logo: "exp/cravefx-logo.png",
-    photos: ["exp/cravefx-1.jpg", "exp/cravefx-2.jpg", "exp/cravefx-3.jpg"],
+    photos: ["exp/cravefx-1.jpg", "exp/cravefx-2.jpg", "exp/cravefx-3.jpg", "exp/cravefx-4.jpg"],
     place: "Kuala Lumpur, Malaysia · Hybrid",
     roles: [
       { title: "Junior Interactive Media and Game Developer", type: "Full-time", start: "2025-02", end: null,
