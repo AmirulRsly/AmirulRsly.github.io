@@ -30,7 +30,7 @@
     return "rare";
   }
   var LOGOS = { "Unity": "unity", "Unreal Engine": "unreal", "PlayCanvas": "playcanvas", "C#": "csharp", "C++": "cpp",
-    "JavaScript": "javascript", "React": "react", "React 19": "react", "Next.js": "nextjs", "Clip Studio Paint": "clipstudio", "Adobe Animate": "animate", "Java": "java", "NetBeans": "netbeans",
+    "JavaScript": "javascript", "React": "react", "React 19": "react", "Next.js": "nextjs", "TypeScript": "typescript", "three.js": "threejs", "HTML5": "html5", "Clip Studio Paint": "clipstudio", "Adobe Animate": "animate", "Java": "java", "NetBeans": "netbeans",
     "Claude": "claude", "ChatGPT": "chatgpt", "Tripo": "tripo" };
   var AI_TAGS = { "Claude Code": "Claude", "Codex": "ChatGPT", "ChatGPT": "ChatGPT", "Tripo": "Tripo" };
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
