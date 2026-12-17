@@ -204,6 +204,25 @@ window.PROJECTS = [
       { src: "wbwebclip1.webp", clip: true }, { src: "wbwebclip2.webp", clip: true }, { src: "wbwebclip3.webp", clip: true }, { src: "wbwebclip4.webp", clip: true }]
   },
   {
+    slug: "minigame-playtest",
+    title: "Minigame Playtest App",
+    short: "My own React and TypeScript app for playtesting Unity WebGL minigames at phone, tablet and desktop sizes.",
+    category: "apps",
+    kind: "Web App",
+    engine: "React 19 · TypeScript · Vite",
+    date: "2026-12",
+    cover: "cover-playtest.webp",
+    tags: ["React", "TypeScript", "Vite", "Unity WebGL", "react-unity-webgl", "Agentic Development", "Developer Tool"],
+    links: [],
+    body: [
+      "My freelance minigames are played inside a client's React app, on mobile and web. This is my own React and TypeScript app that recreates that setup, so I can see how a game fits and plays inside a host app.",
+      "I pick a game from the library and play it in a small phone, phone, tablet or desktop frame, in portrait or landscape. Each frame keeps the device's real resolution and scales down to fit the window.",
+      "For local Unity builds, React and the game talk both ways: an event log shows what the game reports, such as the score or game over, and a form sends data into the game, the way a host app passes in a level or a question set.",
+      "Playtest notes are tagged as a bug, feel or idea, stamped with the device and the time into the session, saved per game in the browser, and can be exported as Markdown. I built it on React 19 using agentic development."
+    ],
+    media: ["playtest1.webp", "playtest2.webp", "playtest3.webp"]
+  },
+  {
     slug: "kebaya-quest",
     title: "Kebaya Quest",
     short: "A web game about the kebaya for the National Heritage Board: I built the kebaya showcase, the screenshot feature and the embroidery minigame.",
