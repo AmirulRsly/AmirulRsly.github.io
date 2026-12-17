@@ -351,7 +351,7 @@
         (p.featured ? '<span class="proj__ribbon badge">Featured</span>' : p.confidential ? '<span class="proj__ribbon proj__client proj__secret">Confidential</span>' : (p.client ? '<span class="proj__ribbon proj__client">Freelance</span>' : "")) +
       "</div>" +
       '<div class="proj__body">' +
-        '<div class="proj__meta"><b>' + esc(p.kind) + "</b><span>" + fmtDate(p.date) + "</span>" + "</div>" +
+        '<div class="proj__meta"><b>' + esc(p.kind) + "</b><span>" + (p.dateLabel ? esc(p.dateLabel) : fmtDate(p.date)) + "</span>" + "</div>" +
         '<h3 class="proj__title">' + esc(p.title) + "</h3>" +
         '<p class="proj__short">' + esc(p.short) + "</p>" +
         '<span class="proj__more">' + (p.category === "art" ? "View artwork" : "View project") + '</span>' +
@@ -510,7 +510,7 @@
   // cat matches a Journey filter button: work, edu, or the project category.
   var events = edu.map(function (e) { return { type: "edu", cat: "edu", date: e.date, pic: school && school.logo ? MEDIA_EXP + school.logo : "", html: '<button class="tl__card" type="button" data-exp>' + tlBadge(school, ICON_CAP) + '<span><span class="tl__date">' + e.date.slice(0, 4) + '</span><span class="tl__title">' + esc(e.title) + '</span><span class="tl__sub">' + esc(e.sub) + "</span></span></button>" }; })
     .concat(projects.map(function (p, i) {
-      return { type: "proj", cat: p.category, date: p.date, pic: MEDIA + p.cover, html: '<button class="tl__card" type="button" data-i="' + i + '"><img class="tl__thumb" src="' + MEDIA + p.cover + '" alt="" loading="lazy"><span><span class="tl__date">' + fmtDate(p.date) + '</span><span class="tl__title">' + esc(p.title) + '</span><span class="tl__sub">' + esc(p.kind) + " · " + esc(p.engine) + "</span></span></button>" };
+      return { type: "proj", cat: p.category, date: p.date, pic: MEDIA + p.cover, html: '<button class="tl__card" type="button" data-i="' + i + '"><img class="tl__thumb" src="' + MEDIA + p.cover + '" alt="" loading="lazy"><span><span class="tl__date">' + (p.dateLabel ? esc(p.dateLabel) : fmtDate(p.date)) + '</span><span class="tl__title">' + esc(p.title) + '</span><span class="tl__sub">' + esc(p.kind) + " · " + esc(p.engine) + "</span></span></button>" };
     }))
     .concat(work.map(function (w) {
       return { type: "work", cat: "work", date: w.r.start, pic: w.c.logo ? MEDIA_EXP + w.c.logo : "", html: '<button class="tl__card" type="button" data-exp>' + tlBadge(w.c, ICON_WORK) + '<span><span class="tl__date">' + fmtDate(w.r.start) + " – " + (w.r.end ? fmtDate(w.r.end) : "Present") + '</span><span class="tl__title">' + esc(w.r.title) + '</span><span class="tl__sub">' + esc(w.c.company) + " · " + esc(w.r.type) + "</span></span></button>" };
@@ -592,7 +592,7 @@
     var p = projects[pi]; if (!p) return;
     cur.p = pi;
     $("#viewerTitle").textContent = p.title;
-    $("#viewerMeta").innerHTML = "<b>" + esc(p.kind) + "</b><span>" + fmtDate(p.date) + "</span><span>" + CAT[p.category] + "</span>" + (p.client ? "<span>Freelance</span>" : "");
+    $("#viewerMeta").innerHTML = "<b>" + esc(p.kind) + "</b><span>" + (p.dateLabel ? esc(p.dateLabel) : fmtDate(p.date)) + "</span><span>" + CAT[p.category] + "</span>" + (p.client ? "<span>Freelance</span>" : "");
     // First paragraph up front, the rest behind "See more".
     $("#viewerBody").innerHTML = "<p>" + esc(p.body[0]) + "</p>" +
       (p.body.length > 1 ? '<div class="viewer__rest" id="viewerRest" hidden>' + p.body.slice(1).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +

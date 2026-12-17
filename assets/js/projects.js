@@ -3,6 +3,7 @@
 // media: "name.webp" for a still, { src: "name.webp", clip: true } for an animated clip.
 // Galleries always show clips before stills (site.js sorts them). client: true adds a "Freelance" label;
 // clientAssets: true adds a note that the client supplied the (AI-generated) art.
+// dateLabel: optional text shown instead of the date (date still sets the order).
 // hidden: true keeps an entry here but leaves it off the site.
 // play: { type: "game" | "video", src, w, h } lets the game or video run inside the gallery (w/h: its shape).
 window.PROJECTS = [
@@ -211,6 +212,7 @@ window.PROJECTS = [
     kind: "Web App",
     engine: "React 19 · TypeScript · Vite",
     date: "2026-12",
+    dateLabel: "2024, rebuilt Dec 2026",
     cover: "cover-playtest.webp",
     tags: ["React", "TypeScript", "Vite", "Unity WebGL", "react-unity-webgl", "Agentic Development", "Developer Tool"],
     links: [],
@@ -218,7 +220,7 @@ window.PROJECTS = [
       "My freelance minigames are played inside a client's React app, on mobile and web. This is my own React and TypeScript app that recreates that setup, so I can see how a game fits and plays inside a host app.",
       "I pick a game from the library and play it in a small phone, phone, tablet or desktop frame, in portrait or landscape. Each frame keeps the device's real resolution and scales down to fit the window.",
       "For local Unity builds, React and the game talk both ways: an event log shows what the game reports, such as the score or game over, and a form sends data into the game, the way a host app passes in a level or a question set.",
-      "Playtest notes are tagged as a bug, feel or idea, stamped with the device and the time into the session, saved per game in the browser, and can be exported as Markdown. I built it on React 19 using agentic development."
+      "Playtest notes are tagged as a bug, feel or idea, stamped with the device and the time into the session, saved per game in the browser, and can be exported as Markdown. The first version dates back to 2024; in December 2026 I rebuilt it from scratch on React 19 using agentic development."
     ],
     media: ["playtest1.webp", "playtest2.webp", "playtest3.webp"]
   },
