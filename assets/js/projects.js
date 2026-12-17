@@ -205,6 +205,25 @@ window.PROJECTS = [
       { src: "wbwebclip1.webp", clip: true }, { src: "wbwebclip2.webp", clip: true }, { src: "wbwebclip3.webp", clip: true }, { src: "wbwebclip4.webp", clip: true }]
   },
   {
+    slug: "kana-michi",
+    title: "Kana Michi",
+    short: "A Next.js site in English and Japanese for learning kana and first JLPT N5 words, with a quiz that brings back what you missed.",
+    category: "apps",
+    kind: "Web App",
+    engine: "Next.js · React 19 · TypeScript",
+    date: "2026-12",
+    cover: "cover-kana.webp",
+    tags: ["Next.js", "React", "TypeScript", "Server Components", "REST API", "Localisation", "SEO", "Vercel", "Agentic Development"],
+    links: [{ label: "Open Kana Michi", url: "https://kana-michi-ebon.vercel.app" }],
+    body: [
+      "I'm learning Japanese for the JLPT N5, so I built a study site for it using agentic development. \"Kana Michi\" means \"kana path\".",
+      "Each kana and word has its own page with audio, 240 pages in all across English and Japanese. Next.js makes them at build time, so they're ready to serve and easy for search engines to read.",
+      "Visitors are sent to English or Japanese based on their browser's language, and can switch on any page. Only the interactive parts, such as the quiz, run their own code in the browser.",
+      "The quiz gets its questions from an API route, mixes in the ones you missed before, and saves your progress in the browser."
+    ],
+    media: ["kana1.webp", "kana2.webp", "kana3.webp", "kana4.webp", "kana5.webp"]
+  },
+  {
     slug: "minigame-playtest",
     title: "Minigame Playtest App",
     short: "My own React and TypeScript app for playtesting Unity WebGL minigames at phone, tablet and desktop sizes.",
