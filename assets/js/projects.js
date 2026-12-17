@@ -232,7 +232,7 @@ window.PROJECTS = [
     engine: "React 19 · TypeScript · Vite",
     date: "2026-12",
     dateLabel: "2024, rebuilt Dec 2026",
-    cover: "cover-playtest.webp",
+    cover: "cover-playtest-quiz.webp",
     tags: ["React", "TypeScript", "Vite", "Unity WebGL", "react-unity-webgl", "Agentic Development", "Developer Tool"],
     links: [],
     body: [
@@ -241,7 +241,7 @@ window.PROJECTS = [
       "For local Unity builds, React and the game talk both ways: an event log shows what the game reports, such as the score or game over, and a form sends data into the game, the way a host app passes in a level or a question set.",
       "Playtest notes are tagged as a bug, feel or idea, stamped with the device and the time into the session, saved per game in the browser, and can be exported as Markdown. The first version dates back to 2024; in December 2026 I rebuilt it from scratch on React 19 using agentic development."
     ],
-    media: ["playtest1.webp", "playtest2.webp", "playtest3.webp"]
+    media: ["playtest-quiz.webp", "playtest-run.webp", "playtest-rhythm.webp"]
   },
   {
     slug: "kebaya-quest",

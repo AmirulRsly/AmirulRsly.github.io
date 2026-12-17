@@ -327,7 +327,7 @@
   /* ---------- Project grid ---------- */
   // Tool logos on the card thumbnail, read from the project's engine line ("Unity · C# · WebGL").
   var LOGOS = { "Unity": "unity", "Unreal Engine": "unreal", "PlayCanvas": "playcanvas", "C#": "csharp", "C++": "cpp",
-    "JavaScript": "javascript", "Clip Studio Paint": "clipstudio", "Adobe Animate": "animate", "Java": "java", "NetBeans": "netbeans",
+    "JavaScript": "javascript", "React": "react", "React 19": "react", "Next.js": "nextjs", "Clip Studio Paint": "clipstudio", "Adobe Animate": "animate", "Java": "java", "NetBeans": "netbeans",
     "Claude": "claude", "ChatGPT": "chatgpt", "Tripo": "tripo" };
   var AI_TAGS = { "Claude Code": "Claude", "Codex": "ChatGPT", "ChatGPT": "ChatGPT", "Tripo": "Tripo" };
   function toolLogos(p) {
