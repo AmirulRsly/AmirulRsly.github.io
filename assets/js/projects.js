@@ -298,7 +298,7 @@ window.PROJECTS = [
   {
     slug: "kana-michi",
     title: "Kana Michi",
-    short: "A Next.js site in English and Japanese for learning kana and first JLPT N5 words, with a quiz that brings back what you missed.",
+    short: "A Next.js site in English and Japanese for learning kana, basic kanji and first JLPT N5 words, with a quiz that brings back what you missed.",
     category: "apps",
     kind: "Web App",
     engine: "Next.js · React 19 · TypeScript",
@@ -308,7 +308,7 @@ window.PROJECTS = [
     links: [{ label: "Open Kana Michi", url: "https://kana-michi-ebon.vercel.app" }],
     body: [
       "I'm learning Japanese for the JLPT N5, so I built a study site for it using agentic development. \"Kana Michi\" means \"kana path\".",
-      "Each kana and word has its own page with audio, 240 pages in all across English and Japanese. Next.js makes them at build time, so they're ready to serve and easy for search engines to read.",
+      "Each kana, kanji and word has its own page, more than 400 in all across English and Japanese. Next.js makes them at build time, so they're ready to serve and easy for search engines to read.",
       "Visitors are sent to English or Japanese based on their browser's language, and can switch on any page. Only the interactive parts, such as the quiz, run their own code in the browser.",
       "The quiz gets its questions from an API route, mixes in the ones you missed before, and saves your progress in the browser."
     ],
@@ -316,21 +316,21 @@ window.PROJECTS = [
   },
   {
     slug: "minigame-playtest",
-    title: "Minigame Playtest App",
-    short: "My own React and TypeScript app for playtesting Unity WebGL minigames at phone, tablet and desktop sizes.",
+    title: "WizardHat",
+    short: "A React and Supabase app where developers put their browser games in front of testers and get organised feedback.",
     category: "apps",
     kind: "Web App",
-    engine: "React 19 · TypeScript · Vite",
+    engine: "React 19 · TypeScript · Supabase",
     date: "2026-12",
     dateLabel: "2024, rebuilt Dec 2026",
     cover: "cover-playtest-quiz.webp",
-    tags: ["React", "TypeScript", "Vite", "Unity WebGL", "react-unity-webgl", "Agentic Development", "Developer Tool"],
+    tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Vite", "Unity WebGL", "Agentic Development", "Developer Tool"],
     links: [],
     body: [
-      "My freelance minigames are played inside a client's React app, on mobile and web. This is my own React and TypeScript app that recreates that setup, so I can see how a game fits and plays inside a host app.",
-      "I pick a game from the library and play it in a small phone, phone, tablet or desktop frame, in portrait or landscape. Each frame keeps the device's real resolution and scales down to fit the window.",
-      "For local Unity builds, React and the game talk both ways: an event log shows what the game reports, such as the score or game over, and a form sends data into the game, the way a host app passes in a level or a question set.",
-      "Playtest notes are tagged as a bug, feel or idea, stamped with the device and the time into the session, saved per game in the browser, and can be exported as Markdown. The first version dates back to 2024; in December 2026 I rebuilt it from scratch on React 19 using agentic development."
+      "It started as my own app for playtesting my freelance minigames the way they run inside a client's React app. The first version dates back to 2024. In December 2026 I rebuilt it on React 19 using agentic development, and it grew into an app with accounts and profiles.",
+      "Testers play at phone, tablet or desktop size, compare two sizes side by side, rate games and report bugs with a picture of the game. Developers upload a web build or link to one, invite people to private games, reply to feedback and mark it fixed.",
+      "A Debug tab shows the game's console, errors, frame rate and memory while it runs. It can pause the game, step one frame at a time, or slow it down.",
+      "Accounts, the database and uploads run on Supabase. The access rules live in the Postgres database itself, and the tests try to break them."
     ],
     media: ["playtest-quiz.webp", "playtest-run.webp", "playtest-rhythm.webp"]
   },
