@@ -205,6 +205,97 @@ window.PROJECTS = [
       { src: "wbwebclip1.webp", clip: true }, { src: "wbwebclip2.webp", clip: true }, { src: "wbwebclip3.webp", clip: true }, { src: "wbwebclip4.webp", clip: true }]
   },
   {
+    slug: "sen",
+    title: "Sen",
+    short: "A demo e-wallet with play money: a customer app in React, a staff office in Vue, and one ASP.NET Core API with books that always add up.",
+    category: "apps",
+    kind: "Web App",
+    engine: "React 19 · Vue 3 · TypeScript · ASP.NET Core · SQL Server",
+    date: "2026-12",
+    cover: "cover-sen.webp",
+    tags: ["React", "Vue", "TypeScript", "ASP.NET Core", "C#", "SQL Server", "Entity Framework Core", "SignalR", "REST API", "OpenAPI", "TanStack Query", "Pinia", "Fintech", "xUnit", "Agentic Development"],
+    links: [],
+    body: [
+      "A personal project built with agentic development. Customers pay each other, split bills and save in pots. Staff check payments that look suspicious, pause wallets and look after the books. Both sides update live.",
+      "Every movement is written twice, once where the money leaves and once where it arrives, and old entries can't be changed. The office adds everything up again and shows that nothing is missing.",
+      "The tests cover what goes wrong with money: a crowd paying each other at the same moment, a connection that breaks in the middle of a payment, and one person trying to approve a large payment alone.",
+      "The TypeScript types for both apps are made from the API's own description, so a change on the server shows up as an error in the code that uses it. All money is pretend."
+    ],
+    media: ["sen1.webp", "sen2.webp", "sen3.webp", "sen4.webp"]
+  },
+  {
+    slug: "rubberband",
+    title: "Rubberband",
+    short: "An interactive page that shows how online games hide lag: your screen and the server side by side, with every trick on a switch.",
+    category: "apps",
+    kind: "Web Demo",
+    engine: "TypeScript · HTML5",
+    date: "2026-12",
+    cover: "cover-rubberband.webp",
+    tags: ["TypeScript", "Netcode", "Client-side Prediction", "Lag Compensation", "Interpolation", "Canvas 2D", "Agentic Development"],
+    links: [{ label: "Open Rubberband", url: "https://rubberband-amber.vercel.app" }],
+    body: [
+      "A personal project built with agentic development. It runs a small two-player shooter twice, once as your screen and once as the server, and draws red rubber bands between where things look and where they really are.",
+      "Six short lessons turn on one trick at a time: prediction, reconciliation, interpolation and lag compensation, ending with a bad Wi-Fi connection. Ping, jitter, packet loss and the server's update rate are sliders, so you can see when each trick stops being enough.",
+      "The server, the connection and the player's screen are plain TypeScript with no game or network library. The simulation is separate from the drawing, so its tests can run whole matches over a bad connection."
+    ],
+    media: ["rubberband1.webp", "rubberband2.webp", "rubberband3.webp"]
+  },
+  {
+    slug: "hurtbox",
+    title: "Hurtbox",
+    short: "A browser tool for drawing hit and hurt boxes on fighting game sprites, with an importer that brings the move into Unity.",
+    category: "apps",
+    kind: "Game Dev Tool",
+    engine: "Vue 3 · TypeScript · Unity · C#",
+    date: "2026-12",
+    cover: "cover-hurtbox.webp",
+    tags: ["Vue", "Pinia", "TypeScript", "SVG", "Unity", "C#", "Editor Tools", "Agentic Development"],
+    links: [{ label: "Open Hurtbox", url: "https://hurtbox.vercel.app" }],
+    body: [
+      "A personal project built with agentic development. You open a sprite sheet, draw the boxes on each frame and set how long it stays on screen. The tool counts the startup, active and recovery frames for you.",
+      "Everything can be undone, work is saved in the browser as you go, and the pictures never leave your computer.",
+      "A saved move is one file. A custom importer in Unity turns it into sprites, an animation clip and the move's boxes, and a small C# component finds the hits. The sample is the brawler attack I animated for Covid Busters."
+    ],
+    media: ["hurtbox1.webp", "hurtbox2.webp"]
+  },
+  {
+    slug: "shade-card",
+    title: "Shade Card",
+    short: "Eight game shaders shown like paint samples. Turn the knobs, edit the GLSL while it runs, and save the result for Unity.",
+    category: "apps",
+    kind: "Web Demo",
+    engine: "TypeScript · HTML5",
+    date: "2026-12",
+    cover: "cover-shade.webp",
+    tags: ["WebGL 2", "GLSL", "HLSL", "Shaders", "Ray Marching", "TypeScript", "Unity", "Agentic Development"],
+    links: [{ label: "Open Shade Card", url: "https://shade-card.vercel.app" }],
+    body: [
+      "A personal project built with agentic development: dissolve, toon, water, shield, fire, hologram, outline and an old TV, each with its code next to it.",
+      "The sliders come from comments in the shader code, so adding a line adds a slider. Mistakes are marked on their line, and the last working picture stays while you fix them.",
+      "It uses WebGL 2 without a graphics library. \"Save for Unity\" turns the GLSL into a Unity shader. All eight were rendered in Unity 6 and compared with the browser's pictures."
+    ],
+    media: ["shade1.webp", "shade2.webp", "shade3.webp", "shade4.webp"]
+  },
+  {
+    slug: "keystall",
+    title: "Keystall",
+    short: "A demo shop for game keys in ASP.NET Core and SQL Server, with a basket, checkout, orders, refunds and a staff area.",
+    category: "apps",
+    kind: "Web App",
+    engine: "ASP.NET Core · C# · SQL Server",
+    date: "2026-12",
+    cover: "cover-keystall.webp",
+    tags: ["ASP.NET Core MVC", "C#", "SQL Server", "Entity Framework Core", "jQuery", "E-commerce", "xUnit", "Agentic Development"],
+    links: [],
+    body: [
+      "A personal project built with agentic development. Customers search for games, fill a basket, check out and get their keys straight away. Staff manage games, keys and orders, and see sales reports.",
+      "The hard part of a key shop is never selling the same key twice. Keys are reserved with row locks in SQL Server, and the tests send crowds of buyers at the last copies at the same moment to prove it.",
+      "It's a demo: apart from three of my own, the games are made up, and no real payments are taken."
+    ],
+    media: ["keystall1.webp", "keystall2.webp", "keystall3.webp"]
+  },
+  {
     slug: "kana-michi",
     title: "Kana Michi",
     short: "A Next.js site in English and Japanese for learning kana and first JLPT N5 words, with a quiz that brings back what you missed.",
